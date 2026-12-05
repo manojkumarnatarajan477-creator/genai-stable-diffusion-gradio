@@ -21,7 +21,7 @@ Convert the API response into a PIL image, create a Gradio interface with a text
 
 
 ### PROGRAM:
-```
+```py
 import os
 import io
 import IPython.display
